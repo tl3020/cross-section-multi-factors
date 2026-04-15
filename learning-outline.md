@@ -35,7 +35,7 @@
 ### 1.2 Python 量化开发环境准备
 
 #### 1.2.1 Python 环境管理
-- Conda 环境创建与管理（`quant research env`）
+- Conda 环境创建与管理（`quant_research_env`）
 - Python 版本选择与兼容性考量
 - 虚拟环境隔离策略：项目级 vs 全局级
 

@@ -1,0 +1,54 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+env/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Data files (too large for git)
+data/raw/
+data/processed/
+data/factors/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.joblib
+
+# Reports (generated)
+reports/
+
+# Logs
+.logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key

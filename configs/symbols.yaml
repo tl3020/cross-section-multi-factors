@@ -1,0 +1,76 @@
+# 品种池配置
+# 商品期货主力合约代码列表
+
+# 黑色系
+ferrous:
+  - rb  # 螺纹钢
+  - hc  # 热卷
+  - i   # 铁矿石
+  - j   # 焦炭
+  - jm  # 焦煤
+
+# 有色金属
+non_ferrous:
+  - cu  # 铜
+  - al  # 铝
+  - zn  # 锌
+  - ni  # 镍
+  - sn  # 锡
+
+# 能源化工
+energy:
+  - sc  # 原油
+  - fu  # 燃料油
+  - bu  # 沥青
+  - MA  # 甲醇
+  - TA  # PTA
+  - eg  # 乙二醇
+
+# 农产品
+agriculture:
+  - m   # 豆粕
+  - y   # 豆油
+  - p   # 棕榈油
+  - OI  # 菜油
+  - RM  # 菜粕
+  - CF  # 棉花
+  - SR  # 白糖
+  - AP  # 苹果
+
+# 贵金属
+precious_metals:
+  - au  # 黄金
+  - ag  # 白银
+
+# ========== Crypto 永续合约 (Binance USDT-M) ==========
+# 主流币
+crypto_major:
+  - BTCUSDT
+  - ETHUSDT
+  - BNBUSDT
+  - SOLUSDT
+  - XRPUSDT
+
+# DeFi / Layer1
+crypto_defi:
+  - AAVEUSDT
+  - UNIUSDT
+  - LINKUSDT
+  - AVAXUSDT
+  - DOTUSDT
+  - NEARUSDT
+  - ATOMUSDT
+  - MATICUSDT
+
+# Meme / 中小市值
+crypto_mid:
+  - DOGEUSDT
+  - ADAUSDT
+  - LTCUSDT
+  - ETCUSDT
+  - FILUSDT
+  - APTUSDT
+  - ARBUSDT
+  - OPUSDT
+  - INJUSDT
+  - SUIUSDT
